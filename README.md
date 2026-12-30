@@ -13,11 +13,13 @@ This repository documents my DSA learning journey, covering fundamental concepts
 - Linked Lists
 - Stacks and Queues
 - Hashing
+- Tries
 - Trees and Binary Search Trees
 - Heaps and Priority Queues
 - Graphs and Graph Algorithms
 - Greedy Algorithms
 - Dynamic Programming
+- Segment Trees
 - Bit Manipulation
 - Other Important DSA Concepts
 
