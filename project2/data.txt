@@ -1,0 +1,10 @@
+1,50000.0,Income,income,Monthly salary,2026-04-27
+2,200.0,Food,income,dhruv Coke,2026-04-27
+3,250.0,Food,expense,Pizza with friends,2026-04-27
+4,180.0,Food,expense,Burger and Coke,2026-04-27
+5,150.0,Travel,expense,Auto to College,2026-04-27
+6,500.0,Travel,expense,Cab ride Weekend,2026-04-27
+7,2000.0,Shopping,expense,Bought Shoes,2026-04-27
+8,1500.0,Shopping,expense,Clothes Purchase,2026-04-27
+9,800.0,Bills,expense,Mobile recharge,2026-04-27
+10,200.0,Travel,expense,Rapido bike,2026-04-28
